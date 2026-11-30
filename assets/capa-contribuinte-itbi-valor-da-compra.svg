@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Balança comparando a etiqueta do valor pago na compra de uma casa com a tabela da prefeitura"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F2A4A"/><stop offset="1" stop-color="#1B3A63"/></linearGradient><linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2C477"/><stop offset="1" stop-color="#C9A24A"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#bg)"/><circle cx="700" cy="70" r="150" fill="#fff" opacity=".04"/><circle cx="80" cy="410" r="120" fill="#C9A24A" opacity=".08"/>
+<rect x="390" y="120" width="20" height="250" fill="url(#gd)"/><rect x="320" y="370" width="160" height="22" rx="8" fill="url(#gd)"/><circle cx="400" cy="112" r="16" fill="#E2C477"/>
+<path d="M190 150 L610 110" stroke="#E2C477" stroke-width="12" stroke-linecap="round"/>
+<path d="M190 150 L130 260 M190 150 L250 260" stroke="#E2C477" stroke-width="3"/><path d="M110 260 h160 a80 26 0 0 1 -160 0z" fill="#E2C477"/>
+<path d="M610 110 L550 220 M610 110 L670 220" stroke="#E2C477" stroke-width="3"/><path d="M530 220 h160 a80 26 0 0 1 -160 0z" fill="#E2C477"/>
+<path d="M140 258 v-56 l50 -40 l50 40 v56z" fill="#fff"/><path d="M128 206 l62 -52 l62 52" fill="none" stroke="#0F2A4A" stroke-width="8" stroke-linejoin="round"/><rect x="176" y="218" width="28" height="40" fill="#1B3A63"/>
+<g transform="translate(-30,-40) rotate(-12 95 190)"><path d="M48 176 h80 l20 18 -20 18 h-80z" fill="url(#gd)"/><circle cx="60" cy="194" r="5" fill="#0F2A4A"/><text x="98" y="201" font-family="Montserrat,Arial" font-weight="800" font-size="18" text-anchor="middle" fill="#0F2A4A">R$</text></g>
+<rect x="562" y="118" width="96" height="100" rx="8" fill="#fff"/><rect x="574" y="134" width="72" height="8" rx="4" fill="#1B3A63"/><rect x="574" y="152" width="72" height="6" rx="3" fill="#B8C2CF"/><rect x="574" y="166" width="72" height="6" rx="3" fill="#B8C2CF"/><rect x="574" y="180" width="72" height="6" rx="3" fill="#B8C2CF"/><rect x="574" y="194" width="50" height="6" rx="3" fill="#B8C2CF"/>
+<rect x="36" y="26" width="110" height="46" rx="10" fill="#0F2A4A" stroke="#E2C477" stroke-width="3"/><text x="91" y="58" font-family="Montserrat,Arial" font-weight="800" font-size="26" text-anchor="middle" fill="#E2C477">ITBI</text>
+<text x="190" y="320" font-family="Montserrat,Arial" font-weight="800" font-size="22" text-anchor="middle" fill="#fff">VALOR PAGO</text>
+<text x="610" y="280" font-family="Montserrat,Arial" font-weight="700" font-size="20" text-anchor="middle" fill="#B8C2CF">TABELA</text>
+</svg>
